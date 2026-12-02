@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "种子加工设备招投标商机雷达"
+display_name_en: "Seed Processing Equipment Radar"
+short_description: "查种子加工设备与成套生产线采购商机"
+description: "面向种子加工设备制造与集成企业发现种子加工设备采购线索；覆盖种子清选精选与比重选、包衣丸粒化、烘干脱粒分级、定量包装与输送除尘设备，以及种子加工成套生产线与加工中心设备的采购安装；默认查全国近30个自然日第1页，排除种子本身采购与供种繁种、加工车间土建与仓储工程、粮食烘干与农机作业、检验仪器单采，分析默认近6个月有限样本。"
+default_prompt: "使用 $seed-processing-equipment-procurement-radar 查询种子加工设备采购商机，并保留设备类型与工序、产能与台套数、业务形态、预算与单价口径、安装验收要求及资格条件的核验状态。"
+examples_zh:
+  - "查全国近30天种子加工设备采购项目，先看第1页。"
+  - "查安徽、甘肃、黑龙江种子加工成套生产线和种子包衣机、烘干设备采购线索。"
+  - "分析近6个月种子加工设备采购与加工线改造项目，说明设备类型、处理能力和预算口径。"
+examples_en:
+  - "Find nationwide seed processing equipment procurement projects from the past 30 days, starting with page one."
+  - "Find seed processing line, seed coating machine and seed dryer purchase notices in Anhui, Gansu and Heilongjiang."
+  - "Analyze six months of seed processing equipment purchases and processing line upgrades, stating equipment types, capacity and budget bases."
+interface:
+  display_name: "种子加工设备招投标商机雷达"
+  short_description: "查种子加工设备与成套生产线采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $seed-processing-equipment-procurement-radar 查询种子加工设备采购商机。"
